@@ -1,7 +1,7 @@
 {
-  "nextNo": 80,
-  "lastSentNo": 79,
-  "lastSentDate": "2026-12-08",
+  "nextNo": 81,
+  "lastSentNo": 80,
+  "lastSentDate": "2026-12-09",
   "sentNos": [
     1,
     4,
@@ -76,7 +76,8 @@
     76,
     77,
     78,
-    79
+    79,
+    80
   ],
   "history": [
     {
@@ -374,6 +375,10 @@
     {
       "no": 79,
       "date": "2026-12-08"
+    },
+    {
+      "no": 80,
+      "date": "2026-12-09"
     }
   ],
   "lastWeeklyDate": "2026-12-05"
